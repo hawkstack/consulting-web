@@ -1,9 +1,3 @@
-
-
-
-
-
-
 import type { Metadata } from "next";
 import { seoMeta } from "../components/seo/seoMeta";
 
