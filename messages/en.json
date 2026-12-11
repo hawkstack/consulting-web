@@ -1,5 +1,7 @@
 {
-  "LanguageSwitcher": { "label": "Select language" },
+  "LanguageSwitcher": {
+    "label": "Select language"
+  },
   "Header": {
     "home": "Home",
     "products": "What we Offer?",
@@ -340,10 +342,18 @@
           "Workforce enablement"
         ],
         "services": [
-          { "title": "Consulting" },
-          { "title": "Solution Design" },
-          { "title": "System Integration" },
-          { "title": "Training Solutions" }
+          {
+            "title": "Consulting"
+          },
+          {
+            "title": "Solution Design"
+          },
+          {
+            "title": "System Integration"
+          },
+          {
+            "title": "Training Solutions"
+          }
         ],
         "servicesCaption": "Integrated services across the transformation lifecycle",
         "primaryPartners": [
@@ -499,25 +509,26 @@
   "ProductShowcase": {
     "content": {
       "eyebrow": "HawkStack Products",
-      "title": ["Modernize with confidence.", "Operate with clarity."],
+      "title": [
+        "Modernize with confidence.",
+        "Operate with clarity."
+      ],
       "description": "AI-assisted products that help enterprises assess readiness, plan technology change and validate critical platforms.",
       "product": {
         "category": "Enterprise Virtualization & Migration Readiness",
         "status": "Under Development",
-        "summary": "A clearer path to modern virtualization.",
-        "description": "Assess readiness, uncover risks and turn workload insights into a practical KubeVirt migration plan.",
+        "summary": "Know Your Readiness. Plan Your Migration.",
+        "description": "Assess workloads, identify risks and build a practical migration roadmap to KubeVirt.",
         "features": [
-          "Identify readiness and blockers.",
-          "Review workloads and dependencies.",
-          "Build a phased execution plan.",
-          "Validate with a PoC."
+          "Assess",
+          "Plan",
+          "Validate"
         ],
-        "ctaLabel": "Plan Your Migration",
-        "imageAlt": "Enterprise servers connected to virtual cloud platforms"
+        "ctaLabel": "Explore KubeVirtStack",
+        "imageAlt": "Silver servers with virtual machine cubes and a blue Kubernetes emblem on a light background"
       }
     }
   },
-
   "WhyHawkStack": {
     "eyebrow": "WHY HAWKSTACK?",
     "title": "Expertise that connects strategy to execution.",
@@ -1142,34 +1153,33 @@
         ]
       }
     }
-  }
-,
+  },
   "AboutHawkStack": {
-    "eyebrow":  "About HawkStack",
-    "capabilities":  [
-                         {
-                             "title":  "Infrastructure",
-                             "description":  "Compute • Storage • Networking"
-                         },
-                         {
-                             "title":  "Enterprise Platforms",
-                             "description":  "Cloud • Kubernetes • Virtualization"
-                         },
-                         {
-                             "title":  "Automation \u0026 AI",
-                             "description":  "Automate operations. Enable AI adoption."
-                         },
-                         {
-                             "title":  "Skills \u0026 Enablement",
-                             "description":  "Train teams. Build lasting capability."
-                         }
-                     ],
-    "footer":  "Consulting \u0026 implementation at every stage.",
-    "title":  "Enterprise technology for digital transformation and AI adoption.",
-    "description":  "We deliver end-to-end solutions across infrastructure, cloud, automation and modern applications.",
-    "supportingCopy":  "We combine consulting, hardware and software solutions, implementation services and enterprise training.",
-    "actionLabel":  "Explore more"
-},
+    "eyebrow": "About HawkStack",
+    "title": "From infrastructure to enterprise AI.",
+    "description": "We help enterprises, government and public sector organizations modernize infrastructure, platforms and operations.",
+    "supportingCopy": "Technology consulting, implementation and enablement—from strategy to operations.",
+    "actionLabel": "Explore HawkStack",
+    "technologiesLabel": "Technologies we work with",
+    "capabilities": [
+      {
+        "title": "Build the foundation",
+        "description": "Compute, storage, networking and security for a dependable enterprise foundation."
+      },
+      {
+        "title": "Modernize your platforms",
+        "description": "Cloud, Kubernetes and virtualization to modernize enterprise platforms."
+      },
+      {
+        "title": "Automate & enable AI",
+        "description": "Streamline operations with automation and enable enterprise AI adoption."
+      },
+      {
+        "title": "Empower your teams",
+        "description": "Enterprise training and enablement for confident, operations-ready teams."
+      }
+    ]
+  },
   "Suse": {
     "content": {
       "hero": {
@@ -1200,10 +1210,7 @@
             "label": "VIRTUALIZATION"
           }
         ],
-        "caption": [
-          "One connected strategy.",
-          "More room to move forward."
-        ],
+        "caption": ["One connected strategy.", "More room to move forward."],
         "illustrationLabel": "SUSE ecosystem: Linux, Kubernetes, and virtualization",
         "brand": "SUSE"
       },
@@ -1332,6 +1339,451 @@
           "label": "Discuss Your SUSE Requirements"
         }
       }
+    }
+  },
+  "Dell": {
+    "content": {
+      "hero": {
+        "brand": {
+          "first": "DELL",
+          "second": "Technologies"
+        },
+        "eyebrow": "ENTERPRISE INFRASTRUCTURE · POWERED BY EXPERTISE",
+        "heading": {
+          "lines": ["Your ambitions need", "a powerful foundation."],
+          "highlight": "Build it with Dell."
+        },
+        "description": "Power business-critical applications, modern virtualization, and enterprise AI with infrastructure designed around your workloads.",
+        "primaryCta": {
+          "label": "Explore Dell solutions",
+          "href": ""
+        },
+        "secondaryCta": {
+          "label": "Talk to an expert",
+          "href": "/contact-us"
+        },
+        "footerLabel": "FOR ENTERPRISES, GOVERNMENT & PUBLIC SECTOR",
+        "imagePath": "/images/product-dell/dell-hero-illustration.svg",
+        "imageAlt": "",
+        "imageTopLabel": "YOUR INFRASTRUCTURE. CONNECTED.",
+        "imageHeading": "One strategy. Every workload.",
+        "imageCaption": "Data center  /  Cloud  /  Edge"
+      },
+      "portfolio": {
+        "eyebrow": "THE DELL PORTFOLIO",
+        "heading": "The right foundation for what’s next.",
+        "headerDescription": [
+          "Choose the building blocks for your business.",
+          "We help connect them into one practical solution."
+        ],
+        "featured": {
+          "id": "poweredge",
+          "category": "01 / COMPUTE",
+          "title": "Dell PowerEdge Servers",
+          "description": "A foundation for business applications, virtualization, Kubernetes and demanding AI workloads.",
+          "linkLabel": "Explore compute solutions",
+          "href": "/contact-us",
+          "imagePath": "/images/product-dell/dell-poweredge-servers.svg",
+          "imageAlt": "Dell PowerEdge rack servers"
+        },
+        "products": [
+          {
+            "id": "powerstore",
+            "category": "02 / STORAGE",
+            "title": "Dell PowerStore",
+            "description": "Support application and database workloads with adaptable enterprise storage.",
+            "linkLabel": "Discuss solution",
+            "href": "/contact-us"
+          },
+          {
+            "id": "powerscale",
+            "category": "03 / UNSTRUCTURED DATA",
+            "title": "Dell PowerScale",
+            "description": "Bring growing file data together for analytics, AI and enterprise content.",
+            "linkLabel": "Discuss solution",
+            "href": "/contact-us"
+          },
+          {
+            "id": "powerprotect",
+            "category": "04 / DATA PROTECTION",
+            "title": "Dell PowerProtect",
+            "description": "Strengthen backup and recovery across your application landscape.",
+            "linkLabel": "Discuss solution",
+            "href": "/contact-us"
+          },
+          {
+            "id": "networking",
+            "category": "05 / CONNECTIVITY",
+            "title": "Dell Networking",
+            "description": "Connect servers, storage and applications with a consistent network foundation.",
+            "linkLabel": "Discuss solution",
+            "href": "/contact-us"
+          }
+        ],
+        "apex": {
+          "category": "06 / DELL APEX",
+          "heading": "Infrastructure on your terms.",
+          "description": "Explore consumption-based infrastructure options.",
+          "linkLabel": "Explore",
+          "href": "/contact-us"
+        }
+      },
+      "integration": {
+        "eyebrow": "FROM PLATFORM TO PRODUCTION",
+        "heading": "Hardware is the start. Integration makes it work.",
+        "description": "HawkStack connects Dell infrastructure with the platforms, applications and operational practices your teams rely on.",
+        "steps": [
+          {
+            "number": "01",
+            "heading": "Plan the foundation",
+            "items": [
+              "Infrastructure assessments",
+              "Workload sizing & architecture",
+              "Compute, storage & network design"
+            ]
+          },
+          {
+            "number": "02",
+            "heading": "Connect your platforms",
+            "items": [
+              "Linux & virtualization",
+              "Kubernetes & application platforms",
+              "AI infrastructure planning"
+            ]
+          },
+          {
+            "number": "03",
+            "heading": "Deliver with confidence",
+            "items": [
+              "Deployment & validation",
+              "Migration & operational handover",
+              "Documentation & team enablement"
+            ]
+          }
+        ]
+      },
+      "whyHawkstack": {
+        "eyebrow": "WHY HAWKSTACK",
+        "heading": [
+          "The right infrastructure.",
+          "A team that sees the whole picture."
+        ],
+        "items": [
+          {
+            "heading": "Workloads first",
+            "description": "Start with application needs, capacity and growth before selecting a configuration."
+          },
+          {
+            "heading": "Platform expertise",
+            "description": "Connect hardware choices with Linux, Kubernetes, virtualization and AI."
+          },
+          {
+            "heading": "Technical clarity",
+            "description": "Align configurations and procurement with the deployment you actually need."
+          },
+          {
+            "heading": "Practical handover",
+            "description": "Give teams a validated environment, clear documentation and operational context."
+          }
+        ]
+      },
+      "process": {
+        "eyebrow": "HOW WE WORK",
+        "heading": ["Clear steps.", "A stronger outcome."],
+        "description": "A practical path from business requirements to an infrastructure platform your team can operate.",
+        "cta": {
+          "label": "Let's map your next project",
+          "href": "/contact-us"
+        },
+        "steps": [
+          {
+            "number": "01",
+            "heading": "Assess & scope",
+            "description": "Understand workloads, existing assets and business priorities."
+          },
+          {
+            "number": "02",
+            "heading": "Design & configure",
+            "description": "Shape the architecture, configurations and implementation plan."
+          },
+          {
+            "number": "03",
+            "heading": "Deploy & validate",
+            "description": "Install, integrate and validate against agreed requirements."
+          },
+          {
+            "number": "04",
+            "heading": "Enable & optimize",
+            "description": "Document the platform and prepare teams for ongoing operations."
+          }
+        ]
+      },
+      "cta": {
+        "eyebrow": "READY FOR YOUR NEXT MOVE?",
+        "heading": "Let’s build around your workload.",
+        "description": [
+          "Share your workloads, current infrastructure and growth plans.",
+          "We’ll help shape the right Dell solution and a practical path forward."
+        ],
+        "cta": {
+          "label": "Discuss your project",
+          "href": "/contact-us"
+        },
+        "supportingItems": [
+          "Infrastructure planning",
+          "Solution design",
+          "Implementation support"
+        ]
+      }
+    }
+  },
+  "DistributionChannel": {
+    "common": {
+      "keyTechnologies": "KEY TECHNOLOGIES",
+      "howHawkStackHelps": "HOW HAWKSTACK HELPS",
+      "logoAlt": "{brand} logo",
+      "discussRequirements": "Discuss your requirements",
+      "brands": {
+        "hawkstack": "HawkStack",
+        "redHat": "Red Hat",
+        "suse": "SUSE",
+        "nutanix": "Nutanix",
+        "dell": "Dell",
+        "dellTechnologies": "Dell Technologies",
+        "mirantis": "Mirantis",
+        "aws": "AWS",
+        "amazon": "Amazon Web Services",
+        "azure": "Microsoft Azure",
+        "googleCloud": "Google Cloud",
+        "cncf": "CNCF"
+      }
+    },
+    "distributionChannel": {
+      "eyebrow": "OUR TECHNOLOGY ECOSYSTEM",
+      "heading": {
+        "0": "Global technology.",
+        "1": "Delivered as one."
+      },
+      "subheading": {
+        "0": "The platforms you trust.",
+        "1": "The expertise to bring them together."
+      },
+      "description": "Accelerate digital transformation and AI adoption with HawkStack. We connect leading OEMs and cloud platforms with consulting, implementation and enterprise enablement—from your data center to your next innovation.",
+      "actions": {
+        "0": {
+          "label": "Explore our ecosystem"
+        }
+      },
+      "audience": "FOR ENTERPRISES · GOVERNMENT · PUBLIC SECTOR",
+      "cardEyebrow": "ONE CONNECTED APPROACH",
+      "cardHeading": {
+        "0": "Technology,",
+        "1": "working together."
+      },
+      "steps": {
+        "0": {
+          "title": "Strategy",
+          "description": "Align technology to your priorities."
+        },
+        "1": {
+          "title": "Integration",
+          "description": "Connect platforms and operations."
+        },
+        "2": {
+          "title": "Delivery",
+          "description": "Implement. Enable. Move forward."
+        }
+      },
+      "logoPanelHeading": "THE TECHNOLOGIES BEHIND YOUR NEXT MOVE",
+      "outcomes": {
+        "eyebrow": "THE OUTCOME COMES FIRST",
+        "heading": "From technology choices to business outcomes.",
+        "items": {
+          "0": {
+            "title": "AI-ready data centers",
+            "description": "Align compute, storage, networking and platforms with enterprise AI requirements."
+          },
+          "1": {
+            "title": "Modern applications",
+            "description": "Connect Kubernetes, cloud and automation for more consistent delivery."
+          },
+          "2": {
+            "title": "Virtualization that fits",
+            "description": "Assess workloads and plan migration around business continuity."
+          },
+          "3": {
+            "title": "Stronger operations",
+            "description": "Combine resilient architecture, security and enterprise enablement."
+          }
+        }
+      }
+    },
+    "distributionPlatforms": {
+      "eyebrow": "01 / ENTERPRISE PLATFORMS",
+      "heading": {
+        "0": "Build the platform.",
+        "1": "Enable what comes next."
+      },
+      "introduction": "Enterprise Linux, Kubernetes, automation and private cloud—connected with HawkStack’s architecture, integration and enablement expertise.",
+      "items": {
+        "0": {
+          "category": "ENTERPRISE PLATFORMS & AUTOMATION",
+          "heading": "Build an open foundation for transformation.",
+          "description": "Red Hat brings together enterprise Linux, Kubernetes, virtualization, automation and AI platforms to run and modernize business-critical workloads.",
+          "technologies": "Red Hat Enterprise Linux · OpenShift · OpenShift Virtualization · Ansible Automation Platform · OpenShift AI",
+          "hawkstackHelps": "Platform architecture, implementation, integration, automation and enterprise training.",
+          "discussionLabel": "Discuss your Red Hat requirements"
+        },
+        "1": {
+          "category": "ENTERPRISE LINUX & KUBERNETES",
+          "heading": "Bring choice and control to hybrid IT.",
+          "description": "SUSE combines enterprise Linux with Rancher-based Kubernetes management and virtualization to support applications across data centers, cloud and edge environments.",
+          "technologies": "SUSE Linux Enterprise · Rancher Prime · SUSE Virtualization",
+          "hawkstackHelps": "Linux and Kubernetes architecture, cluster integration, migration planning and team enablement.",
+          "discussionLabel": "Discuss your SUSE requirements"
+        },
+        "2": {
+          "category": "KUBERNETES & PRIVATE CLOUD",
+          "heading": "Make cloud native capability operational.",
+          "description": "Mirantis provides Kubernetes, container and OpenStack technologies for building and operating cloud native platforms and private cloud environments.",
+          "technologies": "Mirantis Kubernetes Engine · Mirantis OpenStack for Kubernetes · Mirantis Secure Registry",
+          "hawkstackHelps": "Platform consulting, integration and practical training to build deployment and operational capability.",
+          "discussionLabel": "Discuss your Mirantis requirements"
+        }
+      }
+    },
+    "infrastructurePlatforms": {
+      "eyebrow": "02 / INFRASTRUCTURE & VIRTUALIZATION",
+      "heading": "A stronger foundation for every workload.",
+      "items": {
+        "0": {
+          "category": "COMPUTE, STORAGE & DATA PROTECTION",
+          "heading": "Power your enterprise. Prepare for AI.",
+          "description": "Dell Technologies provides the compute, storage and data protection foundations for enterprise applications, virtualization platforms and demanding AI workloads.",
+          "technologies": {
+            "0": "PowerEdge servers",
+            "1": "Enterprise storage",
+            "2": "Data protection",
+            "3": "AI infrastructure"
+          },
+          "hawkstackHelps": {
+            "0": "Infrastructure sizing",
+            "1": "Solution sourcing",
+            "2": "Deployment and integration with enterprise software platforms"
+          },
+          "discussionLabel": "Discuss your Dell Technologies requirements"
+        },
+        "1": {
+          "category": "VIRTUALIZATION & HYBRID CLOUD",
+          "heading": "Simplify the infrastructure behind your business.",
+          "description": "Nutanix brings compute, storage and virtualization together through hyperconverged infrastructure and a unified hybrid cloud platform.",
+          "technologies": {
+            "0": "Nutanix Cloud Infrastructure",
+            "1": "AHV Virtualization",
+            "2": "Prism management"
+          },
+          "hawkstackHelps": {
+            "0": "Infrastructure assessment",
+            "1": "Workload sizing",
+            "2": "Virtualization planning",
+            "3": "Migration validation and platform integration"
+          },
+          "discussionLabel": "Discuss your Nutanix requirements"
+        }
+      }
+    },
+    "cloudPlatforms": {
+      "eyebrow": "03 / CLOUD PLATFORMS",
+      "heading": {
+        "0": "More possibility.",
+        "1": "One connected cloud approach."
+      },
+      "introduction": "Cloud readiness, architecture, migration and operational automation shaped around your business priorities.",
+      "items": {
+        "0": {
+          "heading": "Build for changing business demand.",
+          "description": "AWS offers compute, storage, networking, managed Kubernetes and AI services to support cloud migration and modern application delivery.",
+          "technologies": {
+            "0": "Amazon EC2",
+            "1": "Amazon S3",
+            "2": "Amazon EKS",
+            "3": "Cloud networking",
+            "4": "AI services"
+          },
+          "hawkstackHelps": {
+            "0": "Cloud readiness assessment",
+            "1": "architecture",
+            "2": "workload migration",
+            "3": "Kubernetes integration and operational automation"
+          }
+        },
+        "1": {
+          "heading": "Connect enterprise IT with cloud opportunity.",
+          "description": "Microsoft Azure brings together cloud infrastructure, containers, identity, data and AI services to support connected enterprise and hybrid environments.",
+          "technologies": {
+            "0": "Azure Virtual Machines",
+            "1": "Azure Kubernetes Service",
+            "2": "Azure Arc",
+            "3": "Azure Machine Learning"
+          },
+          "hawkstackHelps": {
+            "0": "Hybrid cloud design",
+            "1": "platform integration",
+            "2": "migration planning and enterprise enablement"
+          }
+        },
+        "2": {
+          "heading": "Turn cloud capability into new possibilities.",
+          "description": "Google Cloud combines infrastructure, managed Kubernetes, analytics and AI capabilities for organizations modernizing applications and building data-driven services.",
+          "technologies": {
+            "0": "Compute Engine",
+            "1": "Google Kubernetes Engine",
+            "2": "BigQuery",
+            "3": "Cloud Storage",
+            "4": "AI services"
+          },
+          "hawkstackHelps": {
+            "0": "Cloud architecture",
+            "1": "container platform integration",
+            "2": "migration planning and implementation guidance"
+          }
+        }
+      }
+    },
+    "cloudEcosystem": {
+      "eyebrow": "BEYOND TECHNOLOGY VENDORS",
+      "heading": "Open technologies. Shared progress.",
+      "description": "CNCF brings together the projects, people and practices shaping cloud native computing. HawkStack’s engagement with this ecosystem complements our platform expertise and enterprise enablement.",
+      "supportingText": {
+        "0": "Kubernetes ecosystem",
+        "1": "Open source practices",
+        "2": "Technical capability"
+      }
+    },
+    "whyHawkStack": {
+      "eyebrow": "WHY HAWKSTACK",
+      "heading": "Technology connected. Business enabled.",
+      "description": "The value is in how it all works together. HawkStack combines technologies and services into a practical path from your current environment to your next stage of growth.",
+      "items": {
+        "0": {
+          "title": "Complete solution delivery",
+          "description": "Consulting, hardware, software, implementation and training brought together around your requirements."
+        },
+        "1": {
+          "title": "Business priorities first",
+          "description": "Technology choices shaped by your workloads, existing investments and operational goals."
+        },
+        "2": {
+          "title": "Capability beyond deployment",
+          "description": "Integration, automation and practical enablement that help teams operate and evolve their platforms."
+        }
+      }
+    },
+    "collaborateCta": {
+      "eyebrow": "COLLABORATE WITH HAWKSTACK",
+      "heading": "Build more. Together.",
+      "description": "Bring your business priorities, technology expertise or next opportunity. Let's create the right solution—and a practical path forward.",
+      "actionLabel": "Start a conversation"
     }
   }
 }
