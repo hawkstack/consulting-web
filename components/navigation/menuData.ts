@@ -1,94 +1,72 @@
 import { MegaItem, OfferingsMenuContent } from "./types";
+import { PRODUCT_TYPES } from "@/constants/productReseller";
+import { homePageData } from "@/data/home/home";
+import { solutions } from "@/data/solutions";
 
 /* ================= PRODUCTS ================= */
 export const products: MegaItem[] = [
   {
     id: "linux",
-    label: "RedHat Linux",
-    title: "RedHat Linux",
-    description:
-      "Build a secure and stable enterprise Linux foundation for mission-critical workloads.Optimized for performance, compliance, and long-term production operations across on-prem and cloud.",
+    translationKey: "linux",
     image: "/images/products/RedHat-Linux.webp",
   },
   {
     id: "ansible",
-    label: "RedHat Ansible",
-    title: "RedHat Ansible",
-    description:
-      "Automate infrastructure, applications, and operations at scale.Reduce manual effort, eliminate configuration drift, and deliver consistent outcomes through automation.",
+    translationKey: "ansible",
     image: "/images/products/RedHat-Ansible.webp",
   },
   {
     id: "openshift",
-    label: "RedHat OpenShift",
-    title: "RedHat OpenShift",
-    description:
-      "Run and manage containerized applications with confidence.A production-ready Kubernetes platform designed for hybrid cloud, DevSecOps, and platform engineering teams.",
+    translationKey: "openshift",
     image: "/images/products/RedHat-OpenShift.webp",
   },
   {
     id: "openstack",
-    label: "RedHat OpenStack",
-    title: "RedHat OpenStack",
-    description:
-      "Design and operate private clouds with full control and flexibility.Deliver scalable compute, storage, and networking for enterprise and cloud-native workloads.",
+    translationKey: "openstack",
     image: "/images/products/RedHat-OpenStack.webp",
   },
   {
-    id: "cncf",
-    label: "CNCF",
-    title: "CNCF",
-    description:
-      "A leading open-source foundation that fosters cloud-native innovation by supporting projects like Kubernetes and driving industry standards.",
+    id: PRODUCT_TYPES.CNCF,
+    translationKey: "cncf",
     image: "/images/products/CNCF.webp",
   },
   {
-    id: "mirantis",
-    label: "Mirantis",
-    title: "Mirantis",
-    description:
-      "A cloud-native technology provider that delivers flexible Kubernetes and container solutions to run modern infrastructure at enterprise scale.",
+    id: PRODUCT_TYPES.MIRANTIS,
+    translationKey: "mirantis",
     image: "/images/products/Mirantis.webp",
-    href: "productresellers/mirantis",
+    href: "/product-reseller/mirantis",
   },
 ];
 
 export const offeringsMenuContent: OfferingsMenuContent = {
   tabs: {
-    product: "Product",
-    productResellers: "Product Resellers",
+    product: "product",
+    productResellers: "productResellers",
+    distributionChannel: "distributionChannel",
   },
   featured: {
-    title: "KubeVirtStack",
-    description:
-      "Explore KubeVirtStack solutions designed to unify virtualization and Kubernetes, enabling scalable, secure, and cloud-native infrastructure.",
+    translationKey: "featured",
     image: "/images/products/KubeVirtStack-AI.webp",
     primaryHref: "https://kubevirtstack.com/",
   },
   resellers: [
     {
-      id: "redhat",
-      title: "RedHat",
-      description:
-        "Enterprise open-source solutions for hybrid cloud, automation, and Kubernetes platforms.",
+      id: PRODUCT_TYPES.REDHAT,
+      translationKey: "redhat",
       image: "/images/home/product-reseller/Redhat.webp",
       href: "/product-reseller/redhat",
     },
     {
-      id: "cncf",
-      title: "CNCF",
-      description:
-        "Cloud-native technologies and frameworks powering modern application development.",
+      id: PRODUCT_TYPES.CNCF,
+      translationKey: "cncf",
       image: "/images/home/product-reseller/cncf.webp",
       href: "/product-reseller/cncf",
     },
     {
-      id: "mirantis",
-      title: "Mirantis",
-      description:
-        "Kubernetes and container solutions for scalable and secure cloud environments.",
+      id: PRODUCT_TYPES.MIRANTIS,
+      translationKey: "mirantis",
       image: "/images/home/product-reseller/Mirantis.webp",
-      href: "/coming-soon",
+      href: "/product-reseller/mirantis",
     },
     // {
     //   id: "lenovo",
@@ -99,37 +77,40 @@ export const offeringsMenuContent: OfferingsMenuContent = {
     //   href: "/get-started",
     // },
     {
-      id: "aws",
-      title: "AWS",
-      description:
-        "Comprehensive cloud services for compute, storage, AI/ML, and scalable applications.",
+      id: PRODUCT_TYPES.AWS,
+      translationKey: "aws",
       image: "/images/home/product-reseller/AWS.webp",
-      href: "/coming-soon",
+      href: "/product-reseller/aws",
     },
     {
       id: "gcp",
-      title: "GCP",
-      description:
-        "Google Cloud solutions for data analytics, AI, and cloud-native innovation.",
+      translationKey: "gcp",
       image: "/images/home/product-reseller/google-cloud.webp",
-      href: "/coming-soon",
+      href: "/product-reseller/gcp",
     },
     {
       id: "azure",
-      title: "Azure",
-      description:
-        "Microsoft's cloud platform enabling hybrid cloud, DevOps, and enterprise integration.",
+      translationKey: "azure",
       image: "/images/home/product-reseller/Azure.webp",
-      href: "/coming-soon",
+      href: "/product-reseller/azure",
     },
-    // {
-    //   id: "dell",
-    //   title: "Dell",
-    //   description:
-    //     "Reliable enterprise hardware and infrastructure for modern data centers.",
-    //   badge: "D",
-    //   href: "/get-started",
-    // },
+    {
+      id: "suse",
+      translationKey: "suse",
+      image: "/images/home/product-reseller/Suse.webp",
+      href: "/product-reseller/suse",
+    },
+    {
+      id: "dell",
+      translationKey: "dell",
+      image: "/images/home/product-reseller/dell-logo.png",
+      href: "/product-reseller/dell",
+    },
+    {
+      id: "nutanix",
+      translationKey: "nutanix",
+      image: "/images/home/product-reseller/nutanix-updated.svg",
+    },
     // {
     //   id: "veeam",
     //   title: "Veeam",
@@ -139,83 +120,54 @@ export const offeringsMenuContent: OfferingsMenuContent = {
     //   href: "/get-started",
     // },
   ],
+  distribution: [
+    {
+      id: "ingram",
+      translationKey: "ingram",
+      image: "/images/home/technology-ecosystem/ingram-micro.svg",
+      href: "/get-started",
+    },
+    {
+      id: "redington",
+      translationKey: "redington",
+      image: "/images/home/technology-ecosystem/redington.svg",
+      href: "/get-started",
+    },
+    {
+      id: "gem",
+      translationKey: "gem",
+      image: "/images/home/gem-logo.png",
+      href: "/get-started",
+    },
+  ],
 };
 
-/* ================= SERVICES ================= */
-export const services: MegaItem[] = [
-  {
-    id: "app modernization",
-    label: "App Modernization",
-    title: "App Modernization",
-    description:
-      "Upgrade and re-architect legacy applications using modern frameworks, cloud platforms, and microservices for agility and growth. ",
-    image: "/images/services/App-Modernization.webp",
-    href: "/app-modernization",
-  },
-  {
-    id: "kubeVirt",
-    label: "KubeVirt",
-    title: "KubeVirt",
-    description:
-      "Modernize virtualization by managing VMs alongside containers with Kubernetes-native scalability and control.",
-    image: "/images/services/KubeVirt.webp",
-    href: "/kubevirt-service",
-  },
-  {
-    id: "automation",
-    label: "Automation",
-    title: "Automation",
-    description:
-      "Streamline infrastructure, CI/CD, and operational tasks through intelligent automation and orchestration.",
-    image: "/images/services/Automation.webp",
-    href: "/automation",
-  },
-  {
-    id: "cloud platform operation",
-    label: "Cloud Platform Operation",
-    title: "Cloud Platform Operation",
-    description:
-      "Automate cloud infrastructure provisioning, configuration, and operations for consistent and scalable platforms.",
-    image: "/images/services/Cloud-Platform-Operation.webp",
-    href: "/cloud-platform-operations",
-  },
-  {
-    id: "consulting services",
-    label: "Consulting Services",
-    title: "Consulting Services",
-    description:
-      "Strategic guidance across cloud, platforms, and modern applications that turns decisions into measurable outcomes.",
-    image: "/images/services/Consulting-Services.webp",
-    href: "/consulting-service",
-  },
-  {
-    id: "training services",
-    label: "Training Services",
-    title: "Training Services",
-    description:
-      "Empower teams with industry-relevant training that accelerates learning and real-world application.",
-    image: "/images/services/Training-Services.webp",
-    href: "/training-services",
-  },
-  {
-    id: "kubernetes as a services",
-    label: "Kubernetes as a Services",
-    title: "Kubernetes as a Services",
-    description:
-      "End-to-end Kubernetes management with governance, monitoring, and lifecycle support.",
-    image: "/images/services/Kubernetes-as-a-Services.webp",
-    href: "/kubernetes-as-a-services",
-  },
-];
+/* ================= SOLUTIONS ================= */
+export const services: MegaItem[] = Object.values(solutions).map(
+  (solution, index) => {
+    const menuContent = homePageData.cloudServicesSectionData.services.find(
+      (item) => item.id === solution.slug,
+    );
 
+    if (!menuContent) {
+      throw new Error(
+        `Missing mega menu content for solution: ${solution.slug}`,
+      );
+    }
+
+    return {
+      id: solution.slug,
+      translationKey: String(index),
+      image: menuContent.image,
+      href: `/solutions/${solution.slug}`,
+    };
+  },
+);
 /* ================= COMPANY ================= */
 export const company: MegaItem[] = [
   {
     id: "about us",
-    label: "About Us",
-    title: "About HawkStack",
-    description:
-      "HawkStack builds, modernizes, and operates scalable cloud-native platforms and applications",
+    translationKey: "aboutUs",
     image: "/images/company/About-Us.webp",
     href: "/about-us",
     // href: "`${process.env.NEXT_PUBLIC_TRAINING_URL}/about`",
@@ -223,10 +175,7 @@ export const company: MegaItem[] = [
   },
   {
     id: "career",
-    label: "Career",
-    title: "Career",
-    description:
-      "Build meaningful technology. Grow your career with modern cloud and platform engineering.",
+    translationKey: "career",
     image: "/images/company/Career.webp",
     href: "/career",
   },
@@ -242,19 +191,13 @@ export const company: MegaItem[] = [
   // },
   {
     id: "contact us",
-    label: "Contact Us",
-    title: "Contact Us",
-    description:
-      "Let's connect to discuss how we can help you build and scale modern cloud solutions.",
+    translationKey: "contactUs",
     image: "/images/company/Contact-Us.webp",
     href: "/contact-us",
   },
   {
     id: "hire from us",
-    label: "Hire from us",
-    title: "Hire from us",
-    description:
-      "Access skilled professionals ready to drive innovation, productivity, and growth for your business.",
+    translationKey: "hireFromUs",
     image: "/images/company/Hire-from-us.webp",
     href: "/hire-from-us",
   },
@@ -274,30 +217,22 @@ export const company: MegaItem[] = [
 export const training: MegaItem[] = [
   {
     id: "red hat",
-    label: "Red hat",
-    title: "Red hat",
-    description:
-      "Industry-aligned Red Hat training focused on real-world enterprise Linux and OpenShift skills.",
+    translationKey: "redHat",
     image: "/images/training/Red-hat.webp",
   },
   {
     id: "mirantis",
-    label: "Mirantis",
-    title: "Mirantis",
-    description:
-      "Hands-on Mirantis training designed for production-ready Kubernetes and container platforms.",
+    translationKey: "mirantis",
     image: "/images/training/The-Mirantis.webp",
   },
   {
     id: "cncf",
-    label: "CNCF",
-    title: "CNCF",
-    description:
-      "Cloud-native training built around CNCF projects like Kubernetes, Prometheus, and Envoy.",
+    translationKey: "cncf",
     image: "/images/training/CNCF.webp",
   },
   {
     id: "the linux foundation",
+    translationKey: "linuxFoundation",
     label: "The Linux Foundation",
     title: "The Linux Foundation",
     description:
@@ -306,6 +241,7 @@ export const training: MegaItem[] = [
   },
   {
     id: "customised training",
+    translationKey: "customisedTraining",
     label: "Customised Training",
     title: "Customised Training",
     description:

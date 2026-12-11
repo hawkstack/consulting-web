@@ -1,21 +1,14 @@
 "use client";
 
-import {
-  forwardRef,
-  useState,
-  ChangeEvent,
-  FormEvent,
-} from "react";
+import { forwardRef, useState, ChangeEvent, FormEvent } from "react";
+import { submitConsultingForm } from "@/lib/api/publicClient";
 import { validateEmail, validatePhone } from "../utils/validations";
+import { useTranslations } from "next-intl";
 
-type FormSource =
-  | "openshift"
-  | "unified"
-  | "get_started"
-  | "demo_call";
+type FormSource = "openshift" | "unified" | "get_started" | "demo_call";
 
 interface ContactFormData {
- source: FormSource;
+  source: FormSource;
   firstName: string;
   lastName: string;
   email: string;
@@ -30,8 +23,11 @@ type ContactFormProps = {
 
 const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
   ({ source }, ref) => {
-    const [formData, setFormData] = useState<ContactFormData & { source: FormSource }>({
-      source : "demo_call",
+    const t = useTranslations("Home.contact");
+    const [formData, setFormData] = useState<
+      ContactFormData & { source: FormSource }
+    >({
+      source: "demo_call",
       firstName: "",
       lastName: "",
       email: "",
@@ -39,8 +35,7 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
     });
 
     const [loading, setLoading] = useState(false);
-    const [submitStatus, setSubmitStatus] =
-      useState<SubmitStatus>("idle");
+    const [submitStatus, setSubmitStatus] = useState<SubmitStatus>("idle");
     const [phoneError, setPhoneError] = useState("");
     const [emailError, setEmailError] = useState("");
 
@@ -89,20 +84,8 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
       setLoading(true);
       setSubmitStatus("idle");
 
-      const API_BASE_URL =
-        process.env.NEXT_PUBLIC_API_BASE_URL ?? "";
-
       try {
-        const response = await fetch(
-          `${API_BASE_URL}/api/consultingForms`,
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-            },
-            body: JSON.stringify(formData),
-          }
-        );
+        const response = await submitConsultingForm(formData);
 
         await response.json();
 
@@ -137,27 +120,27 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
     };
 
     return (
-      <div ref={ref} className="w-full bg-white pt-8 xl:pt-15 overflow-hidden">
+      <div ref={ref} className="w-full bg-[#eff6ff] py-12 overflow-hidden">
         <div className="relative w-full">
-          <div 
+          <div
             className="absolute -top-250 left-1/2 -translate-x-1/2 w-[250%] md:w-[190%] lg:w-[180%] xl:w-[160%] h-[2000px] 
-            bg-[#0E245A] shadow-[inset_0px_4px_16px_0px_#09A4FFB2,inset_0px_24px_240px_0px_#0057FF] transition-all duration-700" 
+            bg-[#0E245A] shadow-[inset_0px_4px_16px_0px_#09A4FFB2,inset_0px_24px_240px_0px_#0057FF] transition-all duration-700"
             style={{
-              borderRadius: '90% 90% 0 0',
-              transform: 'translateX(0%) translateY(50%)' 
+              borderRadius: "90% 90% 0 0",
+              transform: "translateX(0%) translateY(50%)",
             }}
           />
           <div className="relative flex flex-col items-center px-4 pt-20 md:pt-28 pb-10 md:pb-15 z-10 text-white">
             {/* Heading */}
             <div className="text-center">
-              <h2 className="font-['Lexend_Deca'] text-[24px] md:text-[32px] lg:text-[36px] font-medium leading-tight">
-                Let’s Build Your Platform, the Right Way
+              <h2 className="font-lexend text-[24px] md:text-[32px] lg:text-[36px] font-medium leading-tight">
+                {t("title")}
               </h2>
 
-              <p className="mt-4 font-['Lexend_Deca'] text-[14px] md:text-[16px] max-w-xl mx-auto">
-                From Red Hat training to enterprise consulting,
+              <p className="mt-4 font-lexend text-[14px] md:text-[16px] max-w-xl mx-auto">
+                {t("descriptionLine1")}
                 <br className="hidden md:block" />
-                we’ll help you move faster and smarter.
+                {t("descriptionLine2")}
               </p>
             </div>
 
@@ -173,14 +156,14 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                 {/* First Name */}
                 <div>
                   <label className="block mb-2 pl-4 text-[12px] font-medium">
-                    First Name <span className="text-red-500">*</span>
+                    {t("firstName")} <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
                     name="firstName"
                     value={firstName}
                     onChange={handleChange}
-                    placeholder="Enter your first name"
+                    placeholder={t("firstNamePlaceholder")}
                     className="w-full h-12 rounded-xl bg-[#020916]
                     px-4 text-sm outline-none"
                   />
@@ -189,14 +172,14 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                 {/* Last Name */}
                 <div>
                   <label className="block mb-2 pl-4 text-[12px] font-medium">
-                    Last Name <span className="text-red-500">*</span>
+                    {t("lastName")} <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
                     name="lastName"
                     value={lastName}
                     onChange={handleChange}
-                    placeholder="Enter your last name"
+                    placeholder={t("lastNamePlaceholder")}
                     className="w-full h-12 rounded-xl bg-[#020916]
                     px-4 text-sm outline-none"
                   />
@@ -205,15 +188,14 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                 {/* Email */}
                 <div>
                   <label className="block mb-2 pl-4 text-[12px] font-medium">
-                    Work Email Address{" "}
-                    <span className="text-red-500">*</span>
+                    {t("workEmail")} <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="email"
                     name="email"
                     value={email}
                     onChange={handleChange}
-                    placeholder="Enter your work email"
+                    placeholder={t("workEmailPlaceholder")}
                     className="w-full h-12 rounded-xl bg-[#020916]
                     px-4 text-sm outline-none"
                   />
@@ -228,15 +210,14 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                 {/* Phone */}
                 <div>
                   <label className="block mb-2 pl-4 text-[12px] font-medium">
-                    Contact Number{" "}
-                    <span className="text-red-500">*</span>
+                    {t("contactNumber")} <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="tel"
                     name="phone"
                     value={phone}
                     onChange={handleChange}
-                    placeholder="Enter your contact number"
+                    placeholder={t("contactNumberPlaceholder")}
                     className="w-full h-12 rounded-xl bg-[#020916]
                     px-4 text-sm outline-none"
                   />
@@ -250,10 +231,10 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
 
               <div className="mt-8 text-center">
                 <h4 className="text-[16px] md:text-[18px] font-bold text-[#DDDEDF]">
-                  Schedule a Demo Call
+                  {t("demoTitle")}
                 </h4>
                 <p className="mt-1 text-[14px] text-[#7F858B]">
-                  Arrange a demo with a member of our team.
+                  {t("demoDescription")}
                 </p>
               </div>
 
@@ -263,7 +244,7 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                 className="font-semibold text-center mt-8 w-full h-12 rounded-full bg-[#0E245A]
                 hover:bg-[#1b3a8f]"
               >
-                {loading ? "Submitting..." : "Submit"}
+                {loading ? t("submitting") : t("submit")}
               </button>
             </form>
           </div>
@@ -275,8 +256,8 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
                   submitStatus === "success"
                     ? "success"
                     : submitStatus === "error"
-                    ? "error"
-                    : "oops"
+                      ? "error"
+                      : "oops"
                 }.webp`}
                 alt={submitStatus}
                 className="max-w-full max-h-[80%] object-contain"
@@ -286,7 +267,7 @@ const ContactForm = forwardRef<HTMLDivElement, ContactFormProps>(
         </div>
       </div>
     );
-  }
+  },
 );
 
 ContactForm.displayName = "ContactForm";

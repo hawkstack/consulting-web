@@ -1,0 +1,1337 @@
+{
+  "LanguageSwitcher": { "label": "Select language" },
+  "Header": {
+    "home": "Home",
+    "products": "What we Offer?",
+    "services": "Solutions",
+    "company": "Company",
+    "training": "Training",
+    "toggleMenu": "Toggle menu",
+    "megaMenu": {
+      "knowMore": "Know More ->",
+      "products": {
+        "tabs": {
+          "product": "Product",
+          "productResellers": "Product Resellers",
+          "distributionChannel": "Distribution Channel"
+        },
+        "featured": {
+          "title": "KubeVirtStack",
+          "description": "Explore KubeVirtStack solutions designed to unify virtualization and Kubernetes, enabling scalable, secure, and cloud-native infrastructure."
+        },
+        "linux": {
+          "title": "Red Hat Linux",
+          "description": "Build a secure and stable enterprise Linux foundation for mission-critical workloads. Optimized for performance, compliance, and long-term production operations across on-premises and cloud."
+        },
+        "ansible": {
+          "title": "Red Hat Ansible",
+          "description": "Automate infrastructure, applications, and operations at scale. Reduce manual effort, eliminate configuration drift, and deliver consistent outcomes through automation."
+        },
+        "openshift": {
+          "title": "Red Hat OpenShift",
+          "description": "Run and manage containerized applications with confidence. A production-ready Kubernetes platform designed for hybrid cloud, DevSecOps, and platform engineering teams."
+        },
+        "openstack": {
+          "title": "Red Hat OpenStack",
+          "description": "Design and operate private clouds with full control and flexibility. Deliver scalable compute, storage, and networking for enterprise and cloud-native workloads."
+        },
+        "cncf": {
+          "title": "CNCF",
+          "description": "A leading open-source foundation that fosters cloud-native innovation by supporting projects like Kubernetes and driving industry standards."
+        },
+        "mirantis": {
+          "title": "Mirantis",
+          "description": "A cloud-native technology provider that delivers flexible Kubernetes and container solutions to run modern infrastructure at enterprise scale."
+        },
+        "resellers": {
+          "redhat": {
+            "title": "Red Hat",
+            "description": "Enterprise open-source solutions for hybrid cloud, automation, and Kubernetes platforms."
+          },
+          "cncf": {
+            "title": "CNCF",
+            "description": "Cloud-native technologies and frameworks powering modern application development."
+          },
+          "mirantis": {
+            "title": "Mirantis",
+            "description": "Kubernetes and container solutions for scalable and secure cloud environments."
+          },
+          "aws": {
+            "title": "AWS",
+            "description": "Comprehensive cloud services for compute, storage, AI/ML, and scalable applications."
+          },
+          "gcp": {
+            "title": "GCP",
+            "description": "Google Cloud solutions for data analytics, AI, and cloud-native innovation."
+          },
+          "azure": {
+            "title": "Azure",
+            "description": "Microsoft's cloud platform enabling hybrid cloud, DevOps, and enterprise integration."
+          },
+          "suse": {
+            "title": "SUSE",
+            "description": "Enterprise Linux and open-source solutions for secure, adaptable infrastructure."
+          },
+          "dell": {
+            "title": "Dell Technologies",
+            "description": "Reliable enterprise hardware and infrastructure for modern data centers."
+          },
+          "nutanix": {
+            "title": "Nutanix",
+            "description": "Enterprise virtualization and hybrid cloud infrastructure."
+          },
+          "ingram": {
+            "title": "Ingram Micro",
+            "description": "Global technology distribution and supply chain services for enterprise IT solutions."
+          },
+          "redington": {
+            "title": "Redington",
+            "description": "Technology distribution and services supporting cloud and enterprise transformation."
+          },
+          "gem": {
+            "title": "GeM",
+            "description": "Government e-Marketplace enabling transparent public-sector procurement and fulfillment."
+          }
+        }
+      },
+      "services": {
+        "appModernization": {
+          "label": "App Modernization",
+          "title": "App Modernization",
+          "description": "Upgrade and re-architect legacy applications using modern frameworks, cloud platforms, and microservices for agility and growth."
+        },
+        "kubevirt": {
+          "label": "KubeVirt",
+          "title": "KubeVirt",
+          "description": "Modernize virtualization by managing VMs alongside containers with Kubernetes-native scalability and control."
+        },
+        "automation": {
+          "label": "Automation",
+          "title": "Automation",
+          "description": "Streamline infrastructure, CI/CD, and operational tasks through intelligent automation and orchestration."
+        },
+        "cloudPlatformOperation": {
+          "label": "Cloud Platform Operation",
+          "title": "Cloud Platform Operation",
+          "description": "Automate cloud infrastructure provisioning, configuration, and operations for consistent and scalable platforms."
+        },
+        "consultingServices": {
+          "label": "Consulting Services",
+          "title": "Consulting Services",
+          "description": "Strategic guidance across cloud, platforms, and modern applications that turns decisions into measurable outcomes."
+        },
+        "trainingServices": {
+          "label": "Training Services",
+          "title": "Training Services",
+          "description": "Empower teams with industry-relevant training that accelerates learning and real-world application."
+        },
+        "kubernetesAsAService": {
+          "label": "Kubernetes as a Service",
+          "title": "Kubernetes as a Service",
+          "description": "End-to-end Kubernetes management with governance, monitoring, and lifecycle support."
+        }
+      },
+      "company": {
+        "aboutUs": {
+          "label": "About Us",
+          "title": "About HawkStack",
+          "description": "HawkStack builds, modernizes, and operates scalable cloud-native platforms and applications."
+        },
+        "career": {
+          "label": "Career",
+          "title": "Career",
+          "description": "Build meaningful technology. Grow your career with modern cloud and platform engineering."
+        },
+        "contactUs": {
+          "label": "Contact Us",
+          "title": "Contact Us",
+          "description": "Let's connect to discuss how we can help you build and scale modern cloud solutions."
+        },
+        "hireFromUs": {
+          "label": "Hire from Us",
+          "title": "Hire from Us",
+          "description": "Access skilled professionals ready to drive innovation, productivity, and growth for your business."
+        }
+      }
+    }
+  },
+  "Home": {
+    "scheduleConsultation": "Schedule a Consultation",
+    "viewSolutions": "View Our Solutions",
+    "learnMore": "Learn More",
+    "exploreOpenRoles": "Explore Open Roles",
+    "content": {
+      "heroSectionData": {
+        "textSlides": [
+          {
+            "eyebrow": "APPLICATION MODERNIZATION",
+            "title": ["Modernize applications.", "Accelerate innovation."],
+            "description": "Transform legacy applications with enterprise Kubernetes to deliver faster, scale confidently, and strengthen resilience."
+          },
+          {
+            "eyebrow": "KUBEVIRTSTACK",
+            "title": ["Move beyond hypervisors.", "Build on KubeVirt."],
+            "description": "Plan your VM migration to Kubernetes-native virtualization with AI-assisted readiness assessment and migration planning.",
+            "badge": "Under Development"
+          }
+        ],
+        "eyebrow": "AI DATA CENTER SOLUTIONS",
+        "title": ["Build the foundation", "for enterprise AI."],
+        "description": "Connect compute, storage, networking and AI platforms to turn ambitious ideas into operational capability.",
+        "primaryAction": {
+          "label": "Explore our solutions"
+        },
+        "secondaryAction": {
+          "label": "Schedule a consultation"
+        },
+        "marketplace": {
+          "brand": "GeM",
+          "brandDescription": "Government e Marketplace",
+          "title": "Available on GeM",
+          "description": "Procure HawkStack solutions through the Government e Marketplace"
+        },
+        "status": {
+          "cluster": "GPU cluster online",
+          "uptime": "99.99% uptime"
+        },
+        "services": [
+          {
+            "title": "Data Center Solutions",
+            "description": "Design and build AI-ready compute, storage and networking that scales with your workloads."
+          },
+          {
+            "title": "Application Modernization",
+            "description": "Move legacy applications to containers and cloud-native platforms without losing momentum."
+          },
+          {
+            "title": "Enterprise Infrastructure & Security",
+            "description": "Harden the stack from servers to network edge with resilient, policy-driven protection."
+          },
+          {
+            "title": "Virtualization & Migration",
+            "description": "Migrate VMs to modern platforms with minimal downtime and a clear rollback path."
+          },
+          {
+            "title": "Technology Consulting",
+            "description": "Turn goals into a practical roadmap, architecture and delivery plan with expert guidance."
+          },
+          {
+            "title": "Enterprise Skills & Enablement",
+            "description": "Train your teams to run, secure and evolve the platforms you deploy."
+          }
+        ]
+      },
+      "cloudServicesSectionData": {
+        "title": "Technology that moves your business forward.",
+        "intro": "Build resilience, accelerate change and strengthen your teams—with connected solutions for enterprises, government and the public sector.",
+        "actionLabel": "Discuss this solution",
+        "services": [
+          {
+            "title": "Data Center Solutions",
+            "headline": "Build a resilient foundation for growth.",
+            "description": "Design and modernize data centers to keep critical services running, use resources efficiently and scale with business demand.",
+            "benefits": [
+              "Business continuity",
+              "Resource efficiency",
+              "Capacity for growth"
+            ],
+            "imageAlt": "Modern data center with rows of server racks"
+          },
+          {
+            "title": "Application Modernization",
+            "headline": "Modernize applications. Accelerate business.",
+            "description": "Transform applications with containers, enterprise Kubernetes platforms and cloud-native technologies to release faster, scale reliably and respond to changing business needs.",
+            "benefits": [
+              "Faster time to market",
+              "Agility to scale",
+              "Reliable application delivery"
+            ],
+            "imageAlt": "Enterprise servers connected to cloud-native platforms"
+          },
+          {
+            "title": "Enterprise Infrastructure & Security",
+            "headline": "Build integrated infrastructure. Strengthen security.",
+            "description": "Design, deploy and integrate servers, enterprise Kubernetes platforms, firewalls and network devices to simplify IT operations, protect critical workloads and support business growth.",
+            "benefits": [
+              "Simplified infrastructure management",
+              "Secure platforms & networks",
+              "Operational resilience"
+            ],
+            "imageAlt": "Secure enterprise infrastructure and integrated server systems"
+          },
+          {
+            "title": "Virtualization & Migration",
+            "headline": "Modernize virtualization. Migrate with confidence.",
+            "description": "Assess, plan and migrate virtual machines to OpenShift Virtualization, supported by KubeVirtStack for AI-assisted readiness assessment, migration planning and validation.",
+            "benefits": [
+              "Reduce migration risk",
+              "Greater platform flexibility",
+              "Business continuity"
+            ],
+            "imageAlt": "Server infrastructure migrating to modern virtual cloud platforms"
+          },
+          {
+            "title": "Enterprise Technology Consulting",
+            "headline": "Design. Integrate. Operate with confidence.",
+            "description": "Design and implement servers, routers, switches and firewalls with enterprise Linux, Kubernetes and Ansible Automation Platform. Integrate hardware and software with ongoing operational support.",
+            "benefits": [
+              "Architecture & system integration",
+              "Hardware & software implementation",
+              "Operations support & optimization"
+            ],
+            "imageAlt": "Enterprise technology consulting and infrastructure planning session"
+          },
+          {
+            "title": "Enterprise Skills & Enablement",
+            "headline": "Build expertise. Accelerate technology adoption.",
+            "description": "Equip teams with enterprise training, learning subscriptions and hands-on labs across infrastructure, cloud, cybersecurity, AI and automation to turn learning into operational capability.",
+            "benefits": [
+              "Practical skills & certification readiness",
+              "Faster platform & AI adoption",
+              "Stronger operational capability"
+            ],
+            "imageAlt": "Team working together on enterprise technology and infrastructure"
+          }
+        ]
+      },
+      "productsSectionData": {
+        "maintitle": "Trusted by Global Technology Leaders",
+        "title": "HawkStack - Product Resellers, Redefined",
+        "subtitle": "End-to-end cloud and DevOps solutions tailored for modern enterprise needs.",
+        "products": [
+          {
+            "category": "ENTERPRISE PLATFORM",
+            "title": "RedHat",
+            "description": "Enterprise open-source solutions for hybrid cloud, automation, and Kubernetes platforms."
+          },
+          {
+            "category": "CLOUD NATIVE",
+            "title": "Mirantis",
+            "description": "Kubernetes and container solutions for scalable, secure cloud environments."
+          },
+          {
+            "category": "CLOUD NATIVE",
+            "title": "CNCF",
+            "description": "Cloud-native technologies powering modern application development."
+          },
+          {
+            "category": "CLOUD NATIVE",
+            "title": "Azure",
+            "description": "Microsoft cloud platform for hybrid cloud, DevOps, and enterprise integration."
+          },
+          {
+            "category": "CLOUD NATIVE",
+            "title": "AWS",
+            "description": "Cloud services for compute, storage, AI/ML, and scalable applications."
+          },
+          {
+            "category": "CLOUD NATIVE",
+            "title": "GCP",
+            "description": "Google Cloud solutions for analytics, AI, and cloud-native innovation."
+          }
+        ]
+      },
+      "digitalTransformationSectionData": {
+        "title": "End-to-end expertise for your digital transformation.",
+        "highlights": [
+          "Modern platforms",
+          "Intelligent automation",
+          "Cloud-native operations",
+          "Workforce enablement"
+        ],
+        "services": [
+          { "title": "Consulting" },
+          { "title": "Solution Design" },
+          { "title": "System Integration" },
+          { "title": "Training Solutions" }
+        ],
+        "servicesCaption": "Integrated services across the transformation lifecycle",
+        "primaryPartners": [
+          {
+            "name": "Red Hat",
+            "caption": "OpenShift · Ansible · Virtualization · AI",
+            "description": "Consulting, solution design, system integration, modernization, operations, and technical training.",
+            "badge": "Strategic partner",
+            "secondaryBadge": "Premier",
+            "footerLabel": "Verify here →"
+          },
+          {
+            "name": "SUSE",
+            "caption": "SUSE Linux · Rancher · RKE · Edge",
+            "description": "Consulting, solution design, system integration, modernization, resilience, and technical training.",
+            "badge": "Strategic partner",
+            "footerLabel": "Verify here →",
+            "partnerAccount": {
+              "label": "Partner Account:",
+              "number": "SF Account No. A245270"
+            }
+          }
+        ],
+        "ecosystemTitle": "Digital transformation delivery ecosystem",
+        "ecosystemPartners": [
+          {
+            "name": "Mirantis",
+            "caption": "Kubernetes Platforms",
+            "footerLabel": "Strategic partner"
+          },
+          {
+            "name": "CNCF",
+            "caption": "Cloud-Native Architecture",
+            "footerLabel": "Silver member"
+          },
+          {
+            "name": "Microsoft Azure",
+            "caption": "Hybrid Cloud & DevOps",
+            "footerLabel": "Strategic partner"
+          },
+          {
+            "name": "AWS",
+            "caption": "Modernization & AI",
+            "footerLabel": "Strategic partner"
+          },
+          {
+            "name": "Google Cloud",
+            "caption": "Data, AI & Platforms",
+            "footerLabel": "Strategic partner"
+          }
+        ],
+        "footerText": "One partner for consulting, solution design, system integration, and workforce enablement."
+      }
+    },
+    "contact": {
+      "title": "Let's Build Your Platform, the Right Way",
+      "descriptionLine1": "From Red Hat training to enterprise consulting, we'll help",
+      "descriptionLine2": "you move faster and smarter.",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter your last name",
+      "workEmail": "Work Email Address",
+      "workEmailPlaceholder": "Enter your work email",
+      "contactNumber": "Contact Number",
+      "contactNumberPlaceholder": "Enter your contact number",
+      "demoTitle": "Schedule a Demo Call",
+      "demoDescription": "Arrange a demo with a member of our team.",
+      "submitting": "Submitting...",
+      "submit": "Submit"
+    }
+  },
+  "Footer": {
+    "links": {
+      "services": {
+        "appModernization": "App Modernization",
+        "kubevirt": "KubeVirt",
+        "automation": "Automation",
+        "cloudPlatformOperation": "Cloud Platform Operation",
+        "consultingServices": "Consulting Services",
+        "trainingServices": "Training Services",
+        "kubernetesAsAService": "Kubernetes as a Service"
+      },
+      "training": {
+        "mirantis": "Mirantis",
+        "cncf": "CNCF",
+        "redhatSolution": "Red Hat Solution",
+        "linuxFoundation": "The Linux Foundation",
+        "customisedTraining": "Customised Training"
+      },
+      "products": {
+        "redhat": "Red Hat",
+        "cncf": "CNCF",
+        "mirantis": "Mirantis",
+        "aws": "AWS",
+        "gcp": "GCP",
+        "azure": "Azure"
+      },
+      "company": {
+        "blog": "Blog",
+        "career": "Career",
+        "gallery": "Gallery",
+        "partner": "Partner",
+        "eventsWebinars": "Events & Webinars",
+        "trendsInsights": "Trends & Insights"
+      },
+      "policies": {
+        "privacyPolicy": "Privacy Policy",
+        "cookiePolicy": "Cookie Policy",
+        "termsOfUse": "Terms of Use"
+      }
+    },
+    "about": "About us",
+    "services": "Services",
+    "products": "Products",
+    "training": "Training",
+    "description": "HawkStack helps businesses accelerate digital transformation through cloud platforms, automation, and modern DevOps practices. From strategy to execution, we build systems that are resilient, scalable, and ready for the future.",
+    "rights": "© 2026 HawkStack. All Rights Reserved."
+  },
+  "TechnologyEcosystem": {
+    "content": {
+      "title": "End to End Expertise for Your",
+      "highlight": "Digital Transformation.",
+      "description": "Integrated solutions to modernize IT, strengthen resilience and accelerate business growth.",
+      "benefits": {
+        "modernize": {
+          "title": ["Modernize", "Enterprise IT"],
+          "description": "Unify infrastructure, cloud and platforms."
+        },
+        "resilience": {
+          "title": ["Strengthen", "Business Resilience"],
+          "description": "Build reliable, scalable operations."
+        },
+        "value": {
+          "title": ["Maximize", "Technology Value"],
+          "description": "Align investments with business priorities."
+        }
+      },
+      "groups": {
+        "enterprise": "Enterprise Platforms",
+        "cloud": "Cloud Platforms",
+        "infrastructure": "Infrastructure Partner"
+      },
+      "distribution": {
+        "eyebrow": "Distribution Channel",
+        "title": "Partners",
+        "description": "Procurement & fulfilment network",
+        "gemName": "GeM — Government e Marketplace"
+      },
+      "ctaLabel": "View More"
+    }
+  },
+  "ProductShowcase": {
+    "content": {
+      "eyebrow": "HawkStack Products",
+      "title": ["Modernize with confidence.", "Operate with clarity."],
+      "description": "AI-assisted products that help enterprises assess readiness, plan technology change and validate critical platforms.",
+      "product": {
+        "category": "Enterprise Virtualization & Migration Readiness",
+        "status": "Under Development",
+        "summary": "A clearer path to modern virtualization.",
+        "description": "Assess readiness, uncover risks and turn workload insights into a practical KubeVirt migration plan.",
+        "features": [
+          "Identify readiness and blockers.",
+          "Review workloads and dependencies.",
+          "Build a phased execution plan.",
+          "Validate with a PoC."
+        ],
+        "ctaLabel": "Plan Your Migration",
+        "imageAlt": "Enterprise servers connected to virtual cloud platforms"
+      }
+    }
+  },
+
+  "WhyHawkStack": {
+    "eyebrow": "WHY HAWKSTACK?",
+    "title": "Expertise that connects strategy to execution.",
+    "intro": "We unite hardware, software and services to build technology environments aligned with your business priorities.",
+    "imageAlt": "Technology professionals collaborating in front of cloud and infrastructure diagrams",
+    "principles": [
+      {
+        "id": "connected-approach",
+        "number": "01",
+        "title": "One connected approach",
+        "description": "Consulting, platforms, infrastructure and enablement work together around your priorities."
+      },
+      {
+        "id": "operations",
+        "number": "02",
+        "title": "Built for operations",
+        "description": "Architecture and delivery decisions account for security, resilience and ongoing management."
+      },
+      {
+        "id": "outcomes",
+        "number": "03",
+        "title": "Business outcomes first",
+        "description": "Every engagement starts with what needs to improve for the organization and its teams."
+      }
+    ]
+  },
+  "BuildYourCareer": {
+    "eyebrow": "BUILD YOUR CAREER WITH US",
+    "title": "Grow your career with HawkStack.",
+    "description": "Join a team solving meaningful technology challenges while learning, collaborating and building solutions that create real impact.",
+    "buttonText": "View open positions",
+    "card": {
+      "eyebrow": "LIFE AT HAWKSTACK",
+      "title": "Learn. Build. Grow together.",
+      "description": "A supportive environment for meaningful work and continuous growth.",
+      "features": [
+        {
+          "id": "meaningful-work",
+          "number": "01",
+          "title": "Work that matters",
+          "description": "Solve meaningful challenges"
+        },
+        {
+          "id": "learning",
+          "number": "02",
+          "title": "Keep learning",
+          "description": "Grow through projects and mentors"
+        },
+        {
+          "id": "teamwork",
+          "number": "03",
+          "title": "Build together",
+          "description": "Collaborate with supportive teams"
+        },
+        {
+          "id": "career-growth",
+          "number": "04",
+          "title": "Grow your career",
+          "description": "Expand skills and opportunities"
+        }
+      ]
+    }
+  },
+  "SectorsSection": {
+    "content": {
+      "eyebrow": "Who we serve",
+      "title": "Enterprises. Government. Public Sector.",
+      "description": "Modernizing infrastructure. Strengthening operations. Enabling growth.",
+      "footer": "One integrated approach. Across critical sectors.",
+      "ctaLabel": "Discuss Your Requirements",
+      "sectors": [
+        {
+          "title": "Enterprises",
+          "description": "Technology aligned with business ambition.",
+          "imageAlt": "Enterprise teams overlooking a modern city"
+        },
+        {
+          "title": "Government",
+          "description": "Digital foundations for public service.",
+          "imageAlt": "Government buildings in New Delhi"
+        },
+        {
+          "title": "Public Sector",
+          "description": "Resilient systems for essential services.",
+          "imageAlt": "Urban transport and essential public infrastructure"
+        }
+      ]
+    }
+  },
+  "Solutions": {
+    "data-center-solutions": {
+      "hero": {
+        "eyebrow": "DATA CENTER & AI SOLUTIONS",
+        "heading": "Build the foundation",
+        "highlightedHeading": "for enterprise AI.",
+        "description": "Integrated compute, storage, networking and security for resilient data centers and scalable AI workloads.",
+        "ctaLabel": "Discuss your requirements"
+      },
+      "expertise": {
+        "heading": "From core infrastructure to AI-ready operations.",
+        "description": "Design, supply, integrate and support the infrastructure your business depends on.",
+        "cards": [
+          {
+            "title": "AI & Enterprise Servers",
+            "description": "GPU-accelerated systems, CPU servers and capacity planning for AI training, inference and critical workloads."
+          },
+          {
+            "title": "Storage & Data Platforms",
+            "description": "Block, file and object storage, data protection and scalable performance for enterprise and AI data."
+          },
+          {
+            "title": "Switches & Routers",
+            "description": "High-speed network fabrics, routing, segmentation and resilient connectivity."
+          },
+          {
+            "title": "Enterprise Firewalls & Security",
+            "description": "Network protection, access controls, secure management and workload isolation."
+          },
+          {
+            "title": "Enterprise Platforms & Automation",
+            "description": "Linux, Kubernetes, virtualization and automation integrated with your infrastructure."
+          },
+          {
+            "title": "Power, Cooling & Facilities",
+            "description": "Racks, UPS, power distribution, cooling and facility readiness coordinated with specialist partners."
+          },
+          {
+            "title": "Backup & Disaster Recovery",
+            "description": "Backup architecture, recovery planning and validation aligned with business continuity goals."
+          },
+          {
+            "title": "Monitoring & Operations",
+            "description": "Infrastructure visibility, capacity management, lifecycle maintenance and operations support."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "A clear path from assessment to operations.",
+        "description": "Move from assessment to implementation with a clear, structured approach built around your business needs.",
+        "steps": [
+          {
+            "title": "Assess & Size",
+            "description": "Understand your goals, workloads and constraints."
+          },
+          {
+            "title": "Design & Supply",
+            "description": "Architect the right solution and source the infrastructure."
+          },
+          {
+            "title": "Integrate & Validate",
+            "description": "Deploy, configure and test for performance and resilience."
+          },
+          {
+            "title": "Enable & Support",
+            "description": "Support your team with ongoing operations and lifecycle management."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED OUTCOMES",
+        "heading": "Built around business priorities.",
+        "description": "Flexible architectures that scale with your business and evolving AI needs.",
+        "takeaway": "Technology aligned to measurable outcomes",
+        "cards": [
+          {
+            "title": "Capacity for growth",
+            "description": "Secure, scalable and well-supported infrastructure for business continuity and peace of mind."
+          },
+          {
+            "title": "Resilient operations",
+            "description": "Flexible architectures that scale with your business and evolving AI needs."
+          },
+          {
+            "title": "AI workload readiness",
+            "description": "Infrastructure designed for today’s AI workloads and tomorrow’s opportunities."
+          }
+        ]
+      }
+    },
+    "application-modernization": {
+      "hero": {
+        "eyebrow": "APPLICATION MODERNIZATION",
+        "heading": "Modernize applications.",
+        "highlightedHeading": "Accelerate business.",
+        "description": "Transform applications with enterprise Kubernetes platforms, cloud-native architecture and delivery automation to improve agility, scalability and reliability.",
+        "ctaLabel": "Discuss your requirements "
+      },
+      "expertise": {
+        "heading": "From legacy complexity to modern application delivery.",
+        "description": "Assess, modernize, integrate and operate applications around your business priorities.",
+        "cards": [
+          {
+            "title": "Application Assessment & Roadmaps",
+            "description": "Evaluate dependencies, risks and business value to define a phased modernization plan."
+          },
+          {
+            "title": "Enterprise Kubernetes Platforms",
+            "description": "Design and implement secure container platforms with networking, storage and operational controls"
+          },
+          {
+            "title": "Containerization & Migration",
+            "description": "Package suitable applications into containers and migrate with testing and rollback planning."
+          },
+          {
+            "title": "Application Architecture & Refactoring",
+            "description": "Modernize selected components with modular services and APIs where they deliver business value."
+          },
+          {
+            "title": "CI/CD & GitOps",
+            "description": "Automate builds, tests and deployments for consistent, repeatable application delivery."
+          },
+          {
+            "title": "APIs & Enterprise Integration",
+            "description": "Connect applications, identity systems, databases and messaging services."
+          },
+          {
+            "title": "Application Security & Governance",
+            "description": "Integrate image scanning, access controls, secrets management and deployment policies."
+          },
+          {
+            "title": "Observability & Operations",
+            "description": "Implement logs, metrics and tracing with performance tuning and ongoing operations support."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "A practical path to modernization.",
+        "description": "Turn modernization strategy into measurable progress through a structured, low-risk journey.",
+        "steps": [
+          {
+            "title": "Assess & Prioritize",
+            "description": "Understand your current applications, dependencies, risks and business goals."
+          },
+          {
+            "title": "Design & Prepare",
+            "description": "Define target architecture, plan the modernization approach and prepare the platform."
+          },
+          {
+            "title": "Modernize & Validate",
+            "description": "Migrate, refactor or rebuild selected applications with testing and validation."
+          },
+          {
+            "title": "Operate & Improve",
+            "description": "Run modernized applications with observability, governance and continuous improvement."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED OUTCOMES",
+        "heading": "Built around business outcomes.",
+        "description": "Modern platforms that help teams release faster, scale confidently and operate with clarity.",
+        "takeaway": "Technology aligned to measurable outcomes",
+        "cards": [
+          {
+            "title": "Simplified operations",
+            "description": "Gain consistent platforms, better visibility and more efficient operations."
+          },
+          {
+            "title": "Scalable, reliable services",
+            "description": "Build applications that can grow with demand and meet business needs."
+          },
+          {
+            "title": "Faster application delivery",
+            "description": "Reduce time from change to value with automated, repeatable delivery processes."
+          }
+        ]
+      }
+    },
+    "enterprise-infrastructure-security": {
+      "hero": {
+        "eyebrow": "ENTERPRISE INFRASTRUCTURE & SECURITY",
+        "heading": "Build integrated infrastructure.",
+        "highlightedHeading": "Strengthen security.",
+        "description": "Connect enterprise hardware, platforms and security to simplify IT operations and protect business-critical workloads.",
+        "ctaLabel": "Discuss your requirements"
+      },
+      "expertise": {
+        "heading": "End-to-end expertise for your enterprise.",
+        "description": "From infrastructure and platforms to networking and security, we help you design, deploy and operate an integrated environment that supports your business goals.",
+        "cards": [
+          {
+            "title": "Servers & Infrastructure",
+            "description": "Deploy enterprise servers, storage and infrastructure aligned with workload requirements."
+          },
+          {
+            "title": "Enterprise Linux & Platforms",
+            "description": "Implement and maintain enterprise operating systems and supporting platform services."
+          },
+          {
+            "title": "Kubernetes & Virtualization",
+            "description": "Integrate container and virtualization platforms with compute, storage and networking."
+          },
+          {
+            "title": "Network Devices & Connectivity",
+            "description": "Configure routers, switches and resilient connectivity with network segmentation."
+          },
+          {
+            "title": "Firewalls & Secure Access",
+            "description": "Implement enterprise firewalls, secure access and network protection."
+          },
+          {
+            "title": "Identity & Platform Hardening",
+            "description": "Integrate identity, access controls, secrets management and platform hardening."
+          },
+          {
+            "title": "Automation & Lifecycle Management",
+            "description": "Standardize configuration, patching and infrastructure maintenance."
+          },
+          {
+            "title": "Monitoring & Operational Resilience",
+            "description": "Improve visibility, incident response and recovery readiness."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "Our delivery approach.",
+        "description": "A structured approach to design, implement and operate a secure and resilient environment.",
+        "steps": [
+          {
+            "title": "Assess & Design",
+            "description": "Understand your requirements and design the right architecture and security model."
+          },
+          {
+            "title": "Deploy & Integrate",
+            "description": "Implement infrastructure, platforms and security components and integrate with your environment."
+          },
+          {
+            "title": "Secure & Validate",
+            "description": "Apply security controls, configure and test for operational readiness."
+          },
+          {
+            "title": "Operate & Improve",
+            "description": "Provide ongoing management, monitoring and optimization to support evolving needs."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED OUTCOMES",
+        "heading": "Built around business priorities.",
+        "description": "A more secure, efficient and resilient IT environment that helps your organization move forward.",
+        "takeaway": "Technology aligned to measurable outcomes",
+        "cards": [
+          {
+            "title": "Operational resilience",
+            "description": "Improve visibility and preparedness to keep your business running and ready for what’s next."
+          },
+          {
+            "title": "Secure platforms & networks",
+            "description": "Strengthen security across your environment to protect business-critical workloads."
+          },
+          {
+            "title": "Simplified infrastructure management",
+            "description": "Bring infrastructure, platforms and security together to reduce complexity and streamline operations."
+          }
+        ]
+      }
+    },
+    "virtualization-migration": {
+      "hero": {
+        "eyebrow": "VIRTUALIZATION & MIGRATION",
+        "heading": "Modernize virtualization.",
+        "highlightedHeading": "Migrate with confidence.",
+        "description": "Assess, plan and migrate workloads to modern virtualization platforms, supported by KubeVirtStack for AI-assisted readiness, planning and validation.",
+        "ctaLabel": "Discuss your requirements"
+      },
+      "expertise": {
+        "heading": "End-to-end expertise for your enterprise.",
+        "description": "From assessment to handover, we help you modernize your virtualization environment and migrate workloads with a structured, low-risk approach.",
+        "cards": [
+          {
+            "title": "Migration Readiness Assessment",
+            "description": "Evaluate workloads, dependencies and platform compatibility before migration."
+          },
+          {
+            "title": "Target Platform Architecture",
+            "description": "Design compute, storage and networking for the destination environment."
+          },
+          {
+            "title": "Virtualization Platform Deployment",
+            "description": "Implement enterprise virtualization platforms integrated with existing infrastructure."
+          },
+          {
+            "title": "Storage & Network Integration",
+            "description": "Prepare storage classes, connectivity and access for migrated workloads."
+          },
+          {
+            "title": "Pilot Migration & Validation",
+            "description": "Test representative workloads and validate performance and functionality."
+          },
+          {
+            "title": "Migration Execution & Cutover",
+            "description": "Coordinate migration waves, cutover activities and rollback plans."
+          },
+          {
+            "title": "Backup & Recovery Readiness",
+            "description": "Prepare protection and recovery procedures for the new environment."
+          },
+          {
+            "title": "Operational Handover & Support",
+            "description": "Provide documentation, team enablement and post-migration support."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "Our delivery approach.",
+        "description": "A structured and practical approach to build skills, validate capability and enable long-term success.",
+        "steps": [
+          {
+            "title": "Assess & Plan",
+            "description": "Understand your environment, objectives and constraints."
+          },
+          {
+            "title": "Prepare & Pilot",
+            "description": "Design the target environment and validate with pilot workloads."
+          },
+          {
+            "title": "Migrate & Validate",
+            "description": "Execute migration waves and validate outcomes."
+          },
+          {
+            "title": "Handover & Support",
+            "description": "Transition to operations with ongoing support."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED OUTCOMES",
+        "heading": "Built around business priorities.",
+        "description": "Helping you achieve your modernization goals with measurable outcomes.",
+        "takeaway": "Technology aligned to measurable outcomes",
+        "cards": [
+          {
+            "title": "Business continuity",
+            "description": "Maintain operational stability through careful planning and execution."
+          },
+          {
+            "title": "Greater platform flexibility",
+            "description": "Modernize your environment to support current and future needs."
+          },
+          {
+            "title": "Reduced migration risk",
+            "description": "Identify and address potential issues early with a structured approach."
+          }
+        ]
+      }
+    },
+    "enterprise-technology-consulting": {
+      "hero": {
+        "eyebrow": "ENTERPRISE TECHNOLOGY CONSULTING",
+        "heading": "Design. Integrate.",
+        "highlightedHeading": "Operate with confidence.",
+        "description": "Align enterprise architecture, hardware and software integration, product implementation and operations support with your business priorities.",
+        "ctaLabel": "Discuss your requirements"
+      },
+      "expertise": {
+        "heading": "End-to-end expertise for your enterprise.",
+        "description": "From strategy to implementation and support, we deliver complete enterprise technology solutions.",
+        "cards": [
+          {
+            "title": "Technology Assessment & Roadmaps",
+            "description": "Identify infrastructure gaps and define practical implementation priorities."
+          },
+          {
+            "title": "Enterprise Architecture & Design",
+            "description": "Develop solution architectures and deployment plans around business needs."
+          },
+          {
+            "title": "Hardware Implementation",
+            "description": "Deploy servers, routers, switches and firewall appliances."
+          },
+          {
+            "title": "Enterprise Platform Implementation",
+            "description": "Implement enterprise Linux, Kubernetes, virtualisation and automation platforms."
+          },
+          {
+            "title": "Hardware & Software Integration",
+            "description": "Connect enterprise products, identity, storage, networking and management services."
+          },
+          {
+            "title": "PoC & Solution Validation",
+            "description": "Evaluate solution fit through scoped proofs of concept and acceptance checks."
+          },
+          {
+            "title": "Operations Support & Optimization",
+            "description": "Support troubleshooting, performance tuning and lifecycle improvements."
+          },
+          {
+            "title": "Documentation & Knowledge Transfer",
+            "description": "Provide implementation records, runbooks and practical team handover."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "Our delivery approach.",
+        "description": "From discovery to ongoing optimization, we deliver solutions aligned with your business goals.",
+        "steps": [
+          {
+            "title": "Discover & Assess",
+            "description": "Understand your business objectives, current environment and requirements."
+          },
+          {
+            "title": "Design & Validate",
+            "description": "Develop solution architectures and implementation plans with clear priorities."
+          },
+          {
+            "title": "Implement & Integrate",
+            "description": "Deploy and integrate hardware, software and services across your environment."
+          },
+          {
+            "title": "Support & Optimize",
+            "description": "Provide ongoing support and optimization to keep your environment aligned with business needs."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED ENABLEMENT",
+        "heading": "Built around business priorities.",
+        "description": "A more resilient, efficient and future-ready environment to support your business.",
+        "takeaway": "Technology aligned to measurable outcomes",
+        "cards": [
+          {
+            "title": "Stronger operational capability",
+            "description": "Build the capability required to operate and evolve enterprise technology with confidence."
+          },
+          {
+            "title": "Integrated enterprise systems",
+            "description": "Coherent, secure and manageable infrastructure across people, processes and technologies."
+          },
+          {
+            "title": "Business-aligned architecture",
+            "description": "Solutions designed around your objectives, operational needs and long-term plans."
+          }
+        ]
+      }
+    },
+    "enterprise-skills-enablement": {
+      "hero": {
+        "eyebrow": "ENTERPRISE SKILLS & ENABLEMENT",
+        "heading": "Build expertise.",
+        "highlightedHeading": "Accelerate technology adoption.",
+        "description": "Equip teams with enterprise training, learning subscriptions and hands-on practice to turn technology investments into operational capability.",
+        "ctaLabel": "Discuss your requirements"
+      },
+      "expertise": {
+        "heading": "End-to-end expertise for your enterprise.",
+        "description": "From foundational skills to advanced platform enablement, we help your teams build the knowledge and hands-on experience to operate, manage and scale modern infrastructure and applications.",
+        "cards": [
+          {
+            "title": "Skills Assessment & Learning Plans",
+            "description": "Align learning priorities with team roles and technology adoption goals."
+          },
+          {
+            "title": "Enterprise Infrastructure Skills",
+            "description": "Develop practical skills across operating systems, servers, storage and networking."
+          },
+          {
+            "title": "Kubernetes & Cloud Platforms",
+            "description": "Build capability in deployment, administration and platform operations."
+          },
+          {
+            "title": "AI & Automation Enablement",
+            "description": "Develop practical skills in AI platforms and enterprise automation."
+          },
+          {
+            "title": "Security & Operational Practices",
+            "description": "Strengthen access management, platform security and troubleshooting skills."
+          },
+          {
+            "title": "Learning Subscriptions & Labs",
+            "description": "Support continuous learning through structured content and hands-on environments."
+          },
+          {
+            "title": "Certification Readiness",
+            "description": "Prepare learners through guided practice and role-aligned learning."
+          },
+          {
+            "title": "Project-Based Knowledge Transfer",
+            "description": "Enable customer teams with workshops, runbooks and implementation handover."
+          }
+        ]
+      },
+      "deliveryApproach": {
+        "heading": "Our delivery approach.",
+        "description": "A structured and practical approach to build skills, validate capability and enable long-term success.",
+        "steps": [
+          {
+            "title": "Assess & Align",
+            "description": "Understand your goals, assess current skills and define priorities."
+          },
+          {
+            "title": "Learn & Practice",
+            "description": "Deliver structured training with hands-on labs and real-world scenarios."
+          },
+          {
+            "title": "Validate & Apply",
+            "description": "Reinforce learning through practical exercises and applied use cases."
+          },
+          {
+            "title": "Enable & Advance",
+            "description": "Support ongoing learning and knowledge transfer to drive continued capability."
+          }
+        ]
+      },
+      "businessEnablement": {
+        "eyebrow": "BUSINESS-LED ENABLEMENT",
+        "heading": "Built around business priorities.",
+        "description": "Practical enablement that helps your teams deliver greater value from technology investments.",
+        "takeaway": "Skills that translate into business outcomes",
+        "cards": [
+          {
+            "title": "Practical enterprise skills",
+            "description": "Focus on real-world skills that improve operational capability."
+          },
+          {
+            "title": "Faster technology adoption",
+            "description": "Help teams get up to speed and contribute sooner."
+          },
+          {
+            "title": "Stronger team capability",
+            "description": "Build confident, self-sufficient teams for long-term success."
+          }
+        ]
+      }
+    }
+  }
+,
+  "AboutHawkStack": {
+    "eyebrow":  "About HawkStack",
+    "capabilities":  [
+                         {
+                             "title":  "Infrastructure",
+                             "description":  "Compute • Storage • Networking"
+                         },
+                         {
+                             "title":  "Enterprise Platforms",
+                             "description":  "Cloud • Kubernetes • Virtualization"
+                         },
+                         {
+                             "title":  "Automation \u0026 AI",
+                             "description":  "Automate operations. Enable AI adoption."
+                         },
+                         {
+                             "title":  "Skills \u0026 Enablement",
+                             "description":  "Train teams. Build lasting capability."
+                         }
+                     ],
+    "footer":  "Consulting \u0026 implementation at every stage.",
+    "title":  "Enterprise technology for digital transformation and AI adoption.",
+    "description":  "We deliver end-to-end solutions across infrastructure, cloud, automation and modern applications.",
+    "supportingCopy":  "We combine consulting, hardware and software solutions, implementation services and enterprise training.",
+    "actionLabel":  "Explore more"
+},
+  "Suse": {
+    "content": {
+      "hero": {
+        "brandTagline": "OPEN BY DESIGN",
+        "heading": [
+          "Your infrastructure.",
+          "Your choice.",
+          "Modernize with SUSE."
+        ],
+        "description": "Build a resilient Linux foundation, simplify Kubernetes operations, and modernize virtualization—with HawkStack guiding every step.",
+        "actions": [
+          {
+            "label": "Explore SUSE solutions"
+          },
+          {
+            "label": "Talk to an expert"
+          }
+        ],
+        "audience": "FOR ENTERPRISES, GOVERNMENT & PUBLIC SECTOR",
+        "nodes": [
+          {
+            "label": "LINUX"
+          },
+          {
+            "label": "KUBERNETES"
+          },
+          {
+            "label": "VIRTUALIZATION"
+          }
+        ],
+        "caption": [
+          "One connected strategy.",
+          "More room to move forward."
+        ],
+        "illustrationLabel": "SUSE ecosystem: Linux, Kubernetes, and virtualization",
+        "brand": "SUSE"
+      },
+      "solutions": {
+        "eyebrow": "Our solutions",
+        "heading": "Open foundations. Greater possibilities.",
+        "description": "Connect your Linux, Kubernetes, and virtualization strategy with SUSE solutions designed for flexibility across data centers, cloud, and edge environments.",
+        "actionLabel": "Explore Product",
+        "exploreLabel": "Explore",
+        "items": [
+          {
+            "name": "SUSE Linux Enterprise Server",
+            "description": "Run business-critical applications on an enterprise Linux platform built for reliability, security, and long-term operational stability."
+          },
+          {
+            "name": "SUSE Rancher Prime",
+            "description": "Simplify Kubernetes management across environments with centralized administration, consistent policies, and enterprise support."
+          },
+          {
+            "name": "SUSE Virtualization",
+            "description": "Modernize virtual infrastructure with a Kubernetes-native platform that brings virtual machines and container operations closer together."
+          },
+          {
+            "name": "SUSE Security",
+            "description": "Strengthen container security with vulnerability management, runtime protection, and policies that help safeguard cloud-native workloads."
+          },
+          {
+            "name": "SUSE Multi Linux Manager",
+            "description": "Centralize provisioning, patching, configuration, and compliance management across supported Linux distributions."
+          },
+          {
+            "name": "SUSE Observability",
+            "description": "Understand application dependencies, investigate issues, and improve visibility across Kubernetes environments."
+          }
+        ]
+      },
+      "whyChoose": {
+        "heading": "Why Choose HawkStack for SUSE?",
+        "description": "Open technology. Practical expertise. Business focused delivery.",
+        "items": [
+          {
+            "title": "Architecture before acquisition:",
+            "description": "Align subscriptions and platform choices with your workloads, operating model, and growth plans."
+          },
+          {
+            "title": "Connected infrastructure expertise:",
+            "description": "Bring Linux, Kubernetes, virtualization, storage, and networking into one implementation roadmap."
+          },
+          {
+            "title": "Migration with clarity:",
+            "description": "Assess dependencies, validate compatibility, and plan a phased transition."
+          },
+          {
+            "title": "Operational readiness:",
+            "description": "Prepare your teams with documentation, knowledge transfer, and practical enablement."
+          }
+        ]
+      },
+      "services": {
+        "eyebrow": "From advisory to operations",
+        "heading": "SUSE Services We Deliver",
+        "services": [
+          {
+            "description": "Subscription advisory, procurement, and renewal planning."
+          },
+          {
+            "description": "Enterprise Linux deployment, hardening, and lifecycle management."
+          },
+          {
+            "description": "Rancher Prime architecture, Kubernetes deployment, and cluster operations."
+          },
+          {
+            "description": "Virtualization assessment, proof of concept, and migration planning."
+          },
+          {
+            "description": "Container security and observability integration."
+          },
+          {
+            "description": "Platform upgrades, troubleshooting, and technical enablement."
+          }
+        ]
+      },
+      "priorities": {
+        "heading": "Built Around Your Priorities",
+        "items": [
+          {
+            "title": "Enterprise IT",
+            "description": "Simplify infrastructure and support application modernization."
+          },
+          {
+            "title": "Government & Public Sector",
+            "description": "Align platform architecture with procurement, security, and operational requirements."
+          },
+          {
+            "title": "Distributed Operations",
+            "description": "Establish consistent management across data centers, cloud, and edge locations."
+          }
+        ]
+      },
+      "delivery": {
+        "eyebrow": "A clear path forward",
+        "heading": "Our Delivery Approach",
+        "steps": [
+          {
+            "title": "Assess",
+            "description": "Review infrastructure, workloads, dependencies, and modernization goals."
+          },
+          {
+            "title": "Design",
+            "description": "Define the architecture, subscription requirements, migration plan, and success criteria."
+          },
+          {
+            "title": "Implement",
+            "description": "Deploy platforms, integrate services, and validate agreed workloads."
+          },
+          {
+            "title": "Enable & Support",
+            "description": "Deliver documentation, team enablement, optimization, and ongoing operational assistance."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Ready to Build Your Next Chapter with SUSE?",
+        "description": "Talk to HawkStack about SUSE subscriptions, Linux modernization, Kubernetes management, and virtualization migration.",
+        "action": {
+          "label": "Discuss Your SUSE Requirements"
+        }
+      }
+    }
+  }
+}
