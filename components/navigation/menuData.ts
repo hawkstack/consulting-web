@@ -106,6 +106,11 @@ export const offeringsMenuContent: OfferingsMenuContent = {
       image: "/images/home/product-reseller/dell-logo.png",
       href: "/product-reseller/dell",
     },
+    {
+      id: "nutanix",
+      translationKey: "nutanix",
+      image: "/images/home/product-reseller/nutanix-updated.svg",
+    },
     // {
     //   id: "veeam",
     //   title: "Veeam",

@@ -76,6 +76,10 @@
             "title": "Dell Technologies",
             "description": "Reliable enterprise hardware and infrastructure for modern data centers."
           },
+          "nutanix": {
+            "title": "Nutanix",
+            "description": "Enterprise virtualization and hybrid cloud infrastructure."
+          },
           "ingram": {
             "title": "Ingram Micro",
             "description": "Global technology distribution and supply chain services for enterprise IT solutions."

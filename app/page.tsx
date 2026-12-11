@@ -1,3 +1,10 @@
+
+
+
+
+
+
+import type { Metadata } from "next";
 import { seoMeta } from "../components/seo/seoMeta";
 
 import HeroSection from "@/components/home/HeroSection";
@@ -15,11 +22,34 @@ import TechnologyCoverage from "@/components/home/TechnologyCoverage/components/
 import { getLocalizedHomePageData } from "@/lib/home/getLocalizedHomePageData";
 import { getTranslations } from "next-intl/server";
 
-// Page-level metadata (SEO)
-export const metadata = seoMeta({
-  title: "HawkStack Consulting | Digital Transformation & Growth ",
+const homepageCopy = {
+  title: "HawkStack Consulting | Digital Transformation & Growth",
   description: "HawkStack Consulting | Digital Transformation & Growth",
-});
+};
+const homepageUrl = "https://hawkstack.com/";
+const shareImage = {
+  url: new URL("/images/hawkstack-share.png", homepageUrl).href,
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "HawkStack logo",
+};
+
+export const metadata: Metadata = {
+  ...seoMeta(homepageCopy),
+  openGraph: {
+    ...homepageCopy,
+    type: "website",
+    url: homepageUrl,
+    siteName: "HawkStack",
+    images: [shareImage],
+  },
+  twitter: {
+    ...homepageCopy,
+    card: "summary_large_image",
+    images: [shareImage],
+  },
+};
 
 export default async function HomePage() {
   const t = await getTranslations("Home");

@@ -196,15 +196,15 @@ export function MegaMenu({
                         </div>
 
                         {item.image ? (
-                          <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white">
+                          <div className={`flex h-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white ${item.id === "nutanix" ? "w-16 px-1" : "w-9"}`}>
                             <Image
                               src={item.image}
                               alt={t(
                                 `products.resellers.${item.translationKey}.title`,
                               )}
-                              width={item.id === "gem" ? 54 : 42}
-                              height={24}
-                              className="h-6 w-auto max-w-[54px] object-contain"
+                              width={item.id === "nutanix" ? 129 : item.id === "gem" ? 54 : 42}
+                              height={item.id === "nutanix" ? 33 : 24}
+                              className={item.id === "nutanix" ? "h-auto w-full" : "h-6 w-auto max-w-[54px] object-contain"}
                             />
                           </div>
                         ) : (
